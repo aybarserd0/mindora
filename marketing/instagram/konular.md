@@ -10,7 +10,7 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - “İyiyim” dediğin ama aslında iyi olmadığın 4 an
 - Terapist seni yargılamaz, işte nedeni
 - [2026-W45] Gece 3'te tekrar oynattığın o konuşma
-- Sınırlar koymak bencillik değil
+- [2026-W49] Sınırlar koymak bencillik değil — Dünya Gönüllüler Günü (5 Aralık) ile
 - Online terapi nasıl işler? 15 saniyede
 - Kaygı ile korku arasındaki fark
 - Terapiye ara vermek de bir karar
@@ -27,7 +27,10 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W48] Kendinle bir arkadaşınla konuştuğun gibi konuş (öz şefkat) — Öğretmenler Günü (24 Kasım) ile “en iyi öğretmenin ne derdi?” olarak
 - (beslenme) Etiket okurken ilk bakacağın 3 şey (sade, yasaksız)
 - (hareket) Soğuk havada hareketsiz kalmamak için 4 ev içi fikir
-- Yılbaşı yaklaşırken “bu yıl hiçbir şey yapamadım” hissi (normalleştirme)
+- [2026-W49] Yılbaşı yaklaşırken “bu yıl hiçbir şey yapamadım” hissi (normalleştirme)
+
+- (beslenme) Kışın sıcak içecekler: keyif mi, alışkanlık mı? (yasaksız, sade)
+- Yılbaşı sofrasında “ne zaman evleniyorsun?” sorusuna hazırlık: nazik sınır cümleleri
 
 ## Kaydırmalı (kaydedilmelik)
 - [2026-W44] İlk terapi seansında ne olur?
@@ -46,9 +49,9 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W48] Kış aylarında modun düşüyorsa: güne iyi gelen küçük adımlar (tanı koymadan; üç alanı birleştiren tanıtım)
 - Terapiden sonra neden yorgun hissedersin? (normalleştirme)
 - [2026-W47] (beslenme) İlk diyetisyen görüşmesinde ne olur?
-- (beslenme) Diyetisyen seçerken sorman gereken 5 soru
+- [2026-W49] (beslenme) Diyetisyen seçerken sorman gereken 5 soru
 - [2026-W48] (beslenme) Yoğun iş temposunda düzenli beslenmenin 5 küçük yolu
-- (hareket) Evde ekipmansız başlamak: ilk haftan için 5 öneri
+- [2026-W49] (hareket) Evde ekipmansız başlamak: ilk haftan için 5 öneri
 - [2026-W47] (hareket) Kişisel antrenörle çalışmak kimler için uygun?
 - (hareket) Salona ilk gidişinde bilmen gereken 6 şey
 - [2026-W46] Bir uzmana güvenmeden önce bakman gereken 5 şey (üç alan, kalite ve güven)
@@ -56,6 +59,9 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - (beslenme) Market alışverişini kolaylaştıran 5 küçük alışkanlık
 - (hareket) Isınma ve soğuma neden atlanmamalı? (sade anlatım)
 - Yılın son ayında kendine nazik bir değerlendirme: 5 soru
+
+- (hareket) Yılın son haftalarında hareketi bırakmamak için 5 küçük plan
+- (beslenme) Kalabalık sofralarda kendini dinlemenin 5 yolu (yasaksız, suçluluksuz)
 
 ## Tekli (mit/gerçek, alıntı)
 - [2026-W44] Mit: Psikoloğa gitmek zayıflıktır
@@ -71,8 +77,10 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - (hareket) Mit: Kadınlar ağırlık çalışınca iri görünür
 - [2026-W45] (beslenme) Mit: Sağlıklı beslenmek için sevdiğin yiyecekleri tamamen bırakmalısın
 - [2026-W46] (hareket) Mit: Ter ne kadar çoksa antrenman o kadar iyi
-- (hareket) Mit: Ertesi gün kas ağrısı yoksa antrenman işe yaramamıştır
+- [2026-W49] (hareket) Mit: Ertesi gün kas ağrısı yoksa antrenman işe yaramamıştır
 - Mit: Terapiye başlayınca hemen iyi hissedersin
+
+- Alıntı: “Dinlenmek de üretkenliğin bir parçası.”
 
 ## Hikâye fikirleri
 - [2026-W44] Anket: Terapiye gitmeyi hiç düşündün mü?
@@ -100,5 +108,10 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W48] (hareket) Anket: Sabah mı akşam mı hareket etmeyi seversin?
 - [2026-W48] Soru kutusu: Bir öğretmeninin sana söylediği, hâlâ aklında olan cümle (Öğretmenler Günü)
 - [2026-W48] (beslenme) Test: Sağlıklı beslenmek için karbonhidratı tamamen bırakmak gerekir mi?
-- (hareket) Kaydırıcı: Bu hafta kendini ne kadar hareketli hissettin?
-- Anket: Kışın enerjin nasıl? “Yerinde” / “Kış uykusundayım 🐻”
+- [2026-W49] (hareket) Kaydırıcı: Bu hafta kendini ne kadar hareketli hissettin?
+- [2026-W49] Anket: Kışın enerjin nasıl? “Yerinde” / “Kış uykusundayım 🐻”
+- [2026-W49] (hareket) Anket: Evde antrenmanın önündeki en büyük engel? “Vakit” / “Motivasyon”
+- [2026-W49] (hareket) Test: Ertesi gün kas ağrısı yoksa antrenman boşa mı gitti?
+- [2026-W49] Soru kutusu: Bu yıl birinin sana yaptığı en güzel iyilik (Dünya Gönüllüler Günü)
+- (beslenme) Anket: Markete listeyle mi gidersin? “Listesiz yaşayamam 📝” / “Aklımda tutarım 🧠”
+- Soru kutusu: 2027'de kendine vermek istediğin küçük bir söz
