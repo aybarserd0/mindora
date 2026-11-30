@@ -1,0 +1,230 @@
+{
+  "week": "2026-W49",
+  "theme": "Aralık'a nazik bir giriş: kendine yer aç, küçük adımlarla hareket et (5 Aralık Dünya Gönüllüler Günü haftası)",
+  "posts": [
+    {
+      "id": "1-reel-bu-yil-hicbir-sey-yapamadim",
+      "format": "reel",
+      "theme": "lilac",
+      "seconds": 14,
+      "step": 2.0,
+      "publish": "Salı 20:00 (1 Aralık)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "Aralık geldi",
+          "lines": [
+            { "text": "Aklından şu geçiyor:" },
+            { "text": "“Bu yıl hiçbir şey yapamadım.”" },
+            { "text": "Peki ya ayakta kaldığın zor günler?" },
+            { "text": "Öğrendiklerin, vazgeçmediğin insanlar?" },
+            { "text": "Onlar da sayılır.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "Aralık geldi ve içinden “Bu yıl yine hiçbir şey yapamadım” mı geçiyor? Bir dakika dur. 🗓️\n\nYıl sonu yaklaşırken listedeki tamamlanmamış hedeflere bakıp kendimizi eleştirmek çok kolay. Oysa bir yılı yalnızca büyük başarılarla ölçmek, zor günlerde ayakta kalmayı, yeni öğrendiklerini ve koruduğun ilişkileri görünmez kılar. Bu hissi çok sık duyuyoruz; yalnız değilsin. İç sesin uzun süredir hep eleştiriyorsa, bunu bir psikologla konuşmak da iyi bir başlangıç olabilir.\n\nBu yıl gurur duyduğun küçük bir şeyi yorumlara yaz. 💬\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#ruhsağlığı", "#psikolog", "#terapi", "#yılsonu", "#özşefkat", "#aralık", "#mindora"],
+      "alt": "Lila zemin üzerinde sırayla beliren yazılar: Aralık geldi. Aklından şu geçiyor: Bu yıl hiçbir şey yapamadım. Peki ya ayakta kaldığın zor günler? Öğrendiklerin, vazgeçmediğin insanlar? Onlar da sayılır.",
+      "music": "Yumuşak, piyanolu, sözsüz bir trend ses ekle (düşük ses)."
+    },
+    {
+      "id": "2-kaydirmali-evde-ekipmansiz-ilk-hafta",
+      "format": "feed",
+      "theme": "cream",
+      "publish": "Çarşamba 20:00 (2 Aralık)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Hareket",
+          "title": "Evde ekipmansız başlamak: **ilk haftan** için 5 öneri",
+          "subtitle": "Soğuk havada salona gitmek zor geliyorsa, salonun bir köşesi yeter."
+        },
+        {
+          "type": "point",
+          "number": "1",
+          "heading": "Küçük başla.",
+          "text": "İlk hafta 10–15 dakika yeterli. Amaç yorulmak değil, **alışkanlık kurmak**."
+        },
+        {
+          "type": "point",
+          "number": "2",
+          "heading": "Temel hareketlerle tanış.",
+          "text": "Squat, duvara dayalı şınav, köprü ve yerinde yürüyüş ekipman gerektirmeyen iyi başlangıçlar."
+        },
+        {
+          "type": "point",
+          "number": "3",
+          "heading": "Isınmayı atlama.",
+          "text": "Birkaç dakikalık hafif hareket, bedenini antrenmana hazırlamanın kolay bir yolu."
+        },
+        {
+          "type": "point",
+          "number": "4",
+          "heading": "Takvimine yaz.",
+          "text": "Haftada üç gün, belirli saatler. **Planlı** hareket, “vakit olursa”dan daha kolay sürer."
+        },
+        {
+          "type": "point",
+          "number": "5",
+          "heading": "Bedenini dinle.",
+          "text": "Hafif zorlanmak normal. Keskin ya da geçmeyen bir ağrı hissedersen ara ver."
+        },
+        {
+          "type": "cta",
+          "theme": "pine",
+          "heading": "İlk antrenmanını ne zaman yapıyorsun?",
+          "text": "Kaydet; başlarken yeniden bak.",
+          "button": "Kaydet",
+          "url": "@mindora.live"
+        }
+      ],
+      "caption": "Spora başlamak için salona, ekipmana ya da pahalı bir üyeliğe ihtiyacın yok. Evde, bu akşam başlayabilirsin. 🏠\n\nHava soğuyunca dışarı çıkmak da salona gitmek de zorlaşıyor. Evde antrenmana başlarken ilk hafta için küçük adımlar yeterli: 10–15 dakikayla başla, squat ve duvara dayalı şınav gibi temel hareketlerle tanış, ısınmayı atlama, antrenmanları takvimine yaz ve bedenini dinle. Seviyene uygun bir plan istersen bir kişisel antrenörle çalışmak işini kolaylaştırabilir.\n\nBu gönderiyi kaydet; ilk antrenmanından önce yeniden bak. 🔖\n\nBir sağlık durumun varsa ya da uzun süredir hareketsizsen başlamadan önce doktoruna danış. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#spor", "#kişiselantrenör", "#evdeantrenman", "#ekipmansızantrenman", "#yenibaşlayanlar", "#kışsporu", "#mindora"],
+      "alt": "Yedi sayfalık kaydırmalı gönderi: Evde ekipmansız başlamak, ilk haftan için 5 öneri. Küçük başla. Temel hareketlerle tanış. Isınmayı atlama. Takvimine yaz. Bedenini dinle. Son sayfa: İlk antrenmanını ne zaman yapıyorsun?"
+    },
+    {
+      "id": "3-tekli-mit-kas-agrisi",
+      "format": "feed",
+      "theme": "mint",
+      "publish": "Perşembe 13:00 (3 Aralık)",
+      "slides": [
+        {
+          "type": "mythfact",
+          "myth": "Ertesi gün kas ağrısı yoksa antrenman işe yaramamıştır.",
+          "fact": "Kas ağrısı, antrenmanın etkili olup olmadığının ölçüsü değildir. Beden hareketlere alıştıkça ağrı azalabilir; asıl fark yaratan düzenlilik ve sana uygun yüklenmedir.",
+          "footnote": "Bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez."
+        }
+      ],
+      "caption": "Antrenmandan ertesi sabah hiçbir yerin ağrımadı diye “Boşa mı çalıştım?” diye düşündün mü? 🤔\n\nKas ağrısı çoğu zaman alışık olmadığın bir hareketin ya da yükün ardından ortaya çıkar. Beden zamanla bu hareketlere alıştıkça ağrı azalabilir; bu, antrenmanın işe yaramadığı anlamına gelmez. Gelişimi ağrıyla değil; düzenlilikle, hareketleri daha rahat yapabilmenle ve kendini nasıl hissettiğinle takip etmek daha sağlıklı bir yaklaşım. Sana uygun yüklenmeyi bir kişisel antrenörle birlikte planlayabilirsin.\n\nHer antrenmandan sonra ağrı bekleyen arkadaşına gönder. 📩\n\nBir sağlık durumun varsa ya da uzun süredir hareketsizsen başlamadan önce doktoruna danış. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#spor", "#kişiselantrenör", "#evdeantrenman", "#kasağrısı", "#spormitleri", "#antrenman", "#mindora"],
+      "alt": "Mint yeşili zemin üzerinde mit ve gerçek kartı. Mit: Ertesi gün kas ağrısı yoksa antrenman işe yaramamıştır. Gerçek: Kas ağrısı, antrenmanın etkili olup olmadığının ölçüsü değildir. Beden hareketlere alıştıkça ağrı azalabilir; asıl fark yaratan düzenlilik ve sana uygun yüklenmedir."
+    },
+    {
+      "id": "4-reel-gonulluler-gunu-sinirlar",
+      "format": "reel",
+      "theme": "pine",
+      "seconds": 14,
+      "step": 2.0,
+      "publish": "Cuma 20:00 (4 Aralık, Dünya Gönüllüler Günü arifesi)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "5 Aralık · Dünya Gönüllüler Günü",
+          "lines": [
+            { "text": "Herkese yetişmeye çalışıyorsun." },
+            { "text": "“Hayır” demek içini burkuyor." },
+            { "text": "Ama boş bir bardaktan su dökülmez." },
+            { "text": "Sınır koymak bencillik değil." },
+            { "text": "Kendine de yer aç.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "Herkese yardım ediyorsun ama sıra kendine gelince hep “sonra” mı diyorsun? 🫶\n\nYarın Dünya Gönüllüler Günü. Başkalarına destek olmak çok değerli; ama kendi ihtiyaçlarını sürekli erteleyince yorgunluk birikebilir. Sınır koymak, sevdiklerinden uzaklaşmak ya da bencil olmak değil; uzun vadede yanlarında kalabilmenin bir yolu. “Hayır” demekte zorlanıyorsan, bunun nedenlerini bir psikologla konuşmak iyi gelebilir.\n\nBu Reels'i herkese yetişmeye çalışan o arkadaşına gönder. 📩\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#dünyagönüllülergünü", "#5aralık", "#sınırlar", "#ruhsağlığı", "#psikolog", "#terapi", "#mindora"],
+      "alt": "Koyu yeşil zemin üzerinde sırayla beliren yazılar: 5 Aralık, Dünya Gönüllüler Günü. Herkese yetişmeye çalışıyorsun. Hayır demek içini burkuyor. Ama boş bir bardaktan su dökülmez. Sınır koymak bencillik değil. Kendine de yer aç.",
+      "music": "Sakin, sıcak, sözsüz bir trend ses ekle (düşük ses)."
+    },
+    {
+      "id": "5-kaydirmali-diyetisyen-secerken-5-soru",
+      "format": "feed",
+      "theme": "lilac",
+      "publish": "Pazar 11:00 (6 Aralık)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beslenme",
+          "title": "Diyetisyen seçerken sorman gereken **5 soru**",
+          "subtitle": "Doğru uzman, hazır bir liste değil; seni dinleyen biri."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "1",
+          "heading": "Diyetisyen unvanı ve belgesi var mı?",
+          "text": "Diyetisyen, beslenme ve diyetetik eğitimi almış bir uzmandır. Belgesini sormaktan çekinme."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "2",
+          "heading": "Beni ve hayatımı dinliyor mu?",
+          "text": "İyi bir görüşme; iş temponu, alışkanlıklarını ve damak tadını **konuşarak** başlar."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "3",
+          "heading": "Yasak listesi mi, denge mi?",
+          "text": "Sevdiğin yiyecekleri yasaklamak yerine onlara **yer açan** bir yaklaşım daha sürdürülebilir olabilir."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "4",
+          "heading": "Ücret ve takip baştan net mi?",
+          "text": "Görüşme sıklığı, ücret ve takip biçimi baştan konuşulursa sürpriz yaşamazsın."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "5",
+          "heading": "Hızlı sonuç vaat ediyor mu?",
+          "text": "“X günde Y kilo” gibi vaatler bir uyarı işareti. Gerçekçi hedefler birlikte belirlenir."
+        },
+        {
+          "type": "cta",
+          "theme": "pine",
+          "heading": "Belgeleri incelenmiş diyetisyenler.",
+          "text": "Mindora'da uzmanların belgeleri incelenir, ücret baştan görünür. Ön eşleşme ücretsiz.",
+          "button": "Ücretsiz eşleşme",
+          "url": "Bağlantı profilde"
+        }
+      ],
+      "caption": "Bir diyetisyenle çalışmaya karar verdin ama kime güveneceğini bilmiyor musun? Önce bu 5 soruyu sor. 🥗\n\nDiyetisyen seçerken unvanına ve belgesine bakmak, seni ve hayatını dinleyip dinlemediğini fark etmek, yasak listesi yerine denge kuran bir yaklaşım aramak, ücret ve takip biçimini baştan konuşmak önemli. “X günde Y kilo” gibi hızlı sonuç vaatleri ise bir uyarı işareti. Mindora'da online diyetisyen, online psikolog ve kişisel antrenörler tek yerde; uzmanların belgeleri incelenir, ücreti baştan görürsün.\n\nÜcretsiz ön eşleşme için bağlantı profilde. 🔗\n\nBir sağlık durumun varsa beslenme düzenini diyetisyeninle birlikte planla. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#beslenme", "#diyetisyen", "#sağlıklıbeslenme", "#onlinediyetisyen", "#diyetisyenseçimi", "#mindora"],
+      "alt": "Yedi sayfalık kaydırmalı gönderi: Diyetisyen seçerken sorman gereken 5 soru. Diyetisyen unvanı ve belgesi var mı? Beni ve hayatımı dinliyor mu? Yasak listesi mi, denge mi? Ücret ve takip baştan net mi? Hızlı sonuç vaat ediyor mu? Son sayfa: Belgeleri incelenmiş diyetisyenler; ön eşleşme ücretsiz."
+    },
+    {
+      "id": "6-hikayeler",
+      "format": "story",
+      "theme": "cream",
+      "publish": "Her gün bir tane (Pazartesi–Cuma)",
+      "slides": [
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Geçen hafta kendini ne kadar hareketli hissettin?",
+          "text": "Bu hafta evde hareket etmeye dair küçük öneriler geliyor.",
+          "sticker": "Kaydırıcı çıkartması (emoji: 🏃)"
+        },
+        {
+          "type": "poll",
+          "theme": "lilac",
+          "heading": "Kışın enerjin nasıl?",
+          "text": "Aralık'ın ilk günü; nabız yoklayalım.",
+          "sticker": "Anket: “Yerinde ⚡” / “Kış uykusundayım 🐻”"
+        },
+        {
+          "type": "poll",
+          "heading": "Evde antrenman yapmanın önündeki en büyük engel ne?",
+          "text": "Cevaplarını oku, bu akşamki gönderiye göz at.",
+          "sticker": "Anket: “Vakit ⏰” / “Motivasyon 😴”"
+        },
+        {
+          "type": "poll",
+          "theme": "pine",
+          "heading": "Ertesi gün kas ağrısı yoksa antrenman boşa mı gitti?",
+          "text": "Cevap bugünkü gönderide.",
+          "sticker": "Test çıkartması: “Evet” / “Hayır” (doğru cevap: Hayır)"
+        },
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Yarın Dünya Gönüllüler Günü. Bu yıl birinin sana yaptığı en güzel iyilik neydi?",
+          "text": "Bazılarını isimsiz olarak hikâyede paylaşacağız.",
+          "sticker": "Soru kutusu çıkartması"
+        }
+      ]
+    }
+  ]
+}
