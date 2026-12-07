@@ -12,13 +12,13 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W45] Gece 3'te tekrar oynattığın o konuşma
 - [2026-W49] Sınırlar koymak bencillik değil — Dünya Gönüllüler Günü (5 Aralık) ile
 - Online terapi nasıl işler? 15 saniyede
-- Kaygı ile korku arasındaki fark
+- [2026-W50] Kaygı ile korku arasındaki fark
 - Terapiye ara vermek de bir karar
 - “Neden bu kadar yorgunum?” Tükenmişliğin sessiz işaretleri (tanı koymadan)
 - Psikoloğuna söylemekten çekindiğin şeyler aslında çok sık duyuluyor
 - [2026-W46] Bir arkadaşın “İyiyim” dediğinde sorabileceğin ikinci soru (Dünya Nezaket Günü, 13 Kasım)
 - [2026-W46] (beslenme) “Pazartesi başlarım” döngüsü
-- (beslenme) Diyetisyen sana yasak listesi vermez, işte neden
+- [2026-W50] (beslenme) Diyetisyen sana yasak listesi vermez, işte neden
 - [2026-W45] (hareket) Spora başlamak için önce forma girmen gerekmiyor
 - [2026-W48] (hareket) Antrenmanı bırakmana neden olan o ilk hafta
 - (hareket) 10 dakikalık hareketin günlük ruh haline etkisi (genel, iddiasız)
@@ -31,6 +31,8 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 
 - (beslenme) Kışın sıcak içecekler: keyif mi, alışkanlık mı? (yasaksız, sade)
 - Yılbaşı sofrasında “ne zaman evleniyorsun?” sorusuna hazırlık: nazik sınır cümleleri
+- Yeni yıl kararı yerine “niyet” belirlemek: daha nazik bir başlangıç
+- (hareket) Merdiven, yürüyüş, esneme: güne yayılan küçük hareketler
 
 ## Kaydırmalı (kaydedilmelik)
 - [2026-W44] İlk terapi seansında ne olur?
@@ -60,8 +62,8 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - (hareket) Isınma ve soğuma neden atlanmamalı? (sade anlatım)
 - Yılın son ayında kendine nazik bir değerlendirme: 5 soru
 
-- (hareket) Yılın son haftalarında hareketi bırakmamak için 5 küçük plan
-- (beslenme) Kalabalık sofralarda kendini dinlemenin 5 yolu (yasaksız, suçluluksuz)
+- [2026-W50] (hareket) Yılın son haftalarında hareketi bırakmamak için 5 küçük plan
+- [2026-W50] (beslenme) Kalabalık sofralarda kendini dinlemenin 5 yolu (yasaksız, suçluluksuz) — Pazar tanıtımıyla birleştirildi
 
 ## Tekli (mit/gerçek, alıntı)
 - [2026-W44] Mit: Psikoloğa gitmek zayıflıktır
@@ -81,6 +83,8 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - Mit: Terapiye başlayınca hemen iyi hissedersin
 
 - Alıntı: “Dinlenmek de üretkenliğin bir parçası.”
+- [2026-W50] Alıntı: “Ruh sağlığı bir lüks değil; herkesin hakkı.” — Dünya İnsan Hakları Günü (10 Aralık) ile
+- (beslenme) Mit: Akşam belli bir saatten sonra yemek yenmez
 
 ## Hikâye fikirleri
 - [2026-W44] Anket: Terapiye gitmeyi hiç düşündün mü?
@@ -91,7 +95,7 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W44] Bağlantı: Ücretsiz ön eşleşme
 - [2026-W45] Haftanın gönderilerinin hatırlatması
 - [2026-W45] Soru kutusu: Stresli bir günde sana en çok ne iyi geliyor?
-- Test: Kaygı ile korku aynı şey mi? (o haftanın Reels'ine hazırlık)
+- [2026-W50] Test: Kaygı ile korku aynı şey mi? (o haftanın Reels'ine hazırlık)
 - [2026-W47] Kaydırıcı: Bugün zihnin ne kadar dolu?
 - [2026-W45] (hareket) Test: Spora başlamak için önce forma girmek mi gerekir?
 - [2026-W48] (beslenme) Anket: Kahvaltı yapar mısın?
@@ -113,5 +117,8 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W49] (hareket) Anket: Evde antrenmanın önündeki en büyük engel? “Vakit” / “Motivasyon”
 - [2026-W49] (hareket) Test: Ertesi gün kas ağrısı yoksa antrenman boşa mı gitti?
 - [2026-W49] Soru kutusu: Bu yıl birinin sana yaptığı en güzel iyilik (Dünya Gönüllüler Günü)
-- (beslenme) Anket: Markete listeyle mi gidersin? “Listesiz yaşayamam 📝” / “Aklımda tutarım 🧠”
-- Soru kutusu: 2027'de kendine vermek istediğin küçük bir söz
+- [2026-W50] (beslenme) Anket: Markete listeyle mi gidersin? “Listesiz yaşayamam 📝” / “Aklımda tutarım 🧠”
+- [2026-W50] Soru kutusu: 2027'de kendine vermek istediğin küçük bir söz
+- [2026-W50] (beslenme) Test: Diyetisyen sana mutlaka bir yasak listesi verir mi?
+- [2026-W50] (hareket) Anket: Aralık'ta hareket planın ne durumda? “Devam ediyorum 💪” / “Ocak'ta başlarım 😅”
+- Soru kutusu: Kış akşamlarında sana en çok ne iyi geliyor?
