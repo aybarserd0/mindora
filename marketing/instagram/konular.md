@@ -26,13 +26,15 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W47] (hareket) Masa başında çalışanlar için 5 dakikalık hareket molası
 - [2026-W48] Kendinle bir arkadaşınla konuştuğun gibi konuş (öz şefkat) — Öğretmenler Günü (24 Kasım) ile “en iyi öğretmenin ne derdi?” olarak
 - (beslenme) Etiket okurken ilk bakacağın 3 şey (sade, yasaksız)
-- (hareket) Soğuk havada hareketsiz kalmamak için 4 ev içi fikir
+- [2026-W52] (hareket) Soğuk havada hareketsiz kalmamak için 4 ev içi fikir — kış gündönümü (21 Aralık) ile
 - [2026-W49] Yılbaşı yaklaşırken “bu yıl hiçbir şey yapamadım” hissi (normalleştirme)
 
 - (beslenme) Kışın sıcak içecekler: keyif mi, alışkanlık mı? (yasaksız, sade)
-- Yılbaşı sofrasında “ne zaman evleniyorsun?” sorusuna hazırlık: nazik sınır cümleleri
+- [2026-W52] Yılbaşı sofrasında “ne zaman evleniyorsun?” sorusuna hazırlık: nazik sınır cümleleri
 - Yeni yıl kararı yerine “niyet” belirlemek: daha nazik bir başlangıç
 - (hareket) Merdiven, yürüyüş, esneme: güne yayılan küçük hareketler
+- Tatil dönüşü ilk iş günü: yavaş başlamak da başlamaktır
+- (beslenme) Yeni yılda “detoks” baskısı: bedenine nazik bir dönüş (yasaksız)
 
 ## Kaydırmalı (kaydedilmelik)
 - [2026-W44] İlk terapi seansında ne olur?
@@ -55,12 +57,12 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W48] (beslenme) Yoğun iş temposunda düzenli beslenmenin 5 küçük yolu
 - [2026-W49] (hareket) Evde ekipmansız başlamak: ilk haftan için 5 öneri
 - [2026-W47] (hareket) Kişisel antrenörle çalışmak kimler için uygun?
-- (hareket) Salona ilk gidişinde bilmen gereken 6 şey
+- [2026-W52] (hareket) Salona ilk gidişinde bilmen gereken 6 şey — Pazar tanıtımıyla birleştirildi
 - [2026-W46] Bir uzmana güvenmeden önce bakman gereken 5 şey (üç alan, kalite ve güven)
 - (beslenme) Kış aylarında su içmeyi unutmamak için 5 küçük hatırlatıcı
 - (beslenme) Market alışverişini kolaylaştıran 5 küçük alışkanlık
 - (hareket) Isınma ve soğuma neden atlanmamalı? (sade anlatım)
-- Yılın son ayında kendine nazik bir değerlendirme: 5 soru
+- [2026-W52] Yılın son ayında kendine nazik bir değerlendirme: 5 soru
 
 - [2026-W50] (hareket) Yılın son haftalarında hareketi bırakmamak için 5 küçük plan
 - [2026-W50] (beslenme) Kalabalık sofralarda kendini dinlemenin 5 yolu (yasaksız, suçluluksuz) — Pazar tanıtımıyla birleştirildi
@@ -84,7 +86,7 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 
 - Alıntı: “Dinlenmek de üretkenliğin bir parçası.”
 - [2026-W50] Alıntı: “Ruh sağlığı bir lüks değil; herkesin hakkı.” — Dünya İnsan Hakları Günü (10 Aralık) ile
-- (beslenme) Mit: Akşam belli bir saatten sonra yemek yenmez
+- [2026-W52] (beslenme) Mit: Akşam belli bir saatten sonra yemek yenmez
 
 ## Hikâye fikirleri
 - [2026-W44] Anket: Terapiye gitmeyi hiç düşündün mü?
@@ -121,4 +123,9 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W50] Soru kutusu: 2027'de kendine vermek istediğin küçük bir söz
 - [2026-W50] (beslenme) Test: Diyetisyen sana mutlaka bir yasak listesi verir mi?
 - [2026-W50] (hareket) Anket: Aralık'ta hareket planın ne durumda? “Devam ediyorum 💪” / “Ocak'ta başlarım 😅”
-- Soru kutusu: Kış akşamlarında sana en çok ne iyi geliyor?
+- [2026-W52] Soru kutusu: Kış akşamlarında sana en çok ne iyi geliyor?
+- [2026-W52] (hareket) Anket: Hava soğuyunca sen hangisisin? “Yine de çıkarım 🧣” / “Battaniyeyle birim 🛋️”
+- [2026-W52] Kaydırıcı: Bu yıl kendine ne kadar nazik davrandın?
+- [2026-W52] (beslenme) Test: Akşam yemeği için herkese uyan tek bir saat var mı?
+- [2026-W52] Anket: Yılbaşı sofrasında en çok hangi soru geliyor?
+- Kaydırıcı: Yeni yılın ilk haftasında enerjin nasıl?

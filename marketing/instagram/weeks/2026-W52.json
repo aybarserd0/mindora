@@ -1,0 +1,242 @@
+{
+  "week": "2026-W52",
+  "theme": "En uzun geceden yeni yıla: evde küçük hareketler, kendine nazik bir yıl değerlendirmesi, sofrada nazik sınırlar (21 Aralık kış gündönümü haftası)",
+  "posts": [
+    {
+      "id": "1-reel-en-uzun-gece-evde-hareket",
+      "format": "reel",
+      "theme": "pine",
+      "seconds": 15,
+      "step": 2.0,
+      "publish": "Salı 20:00 (22 Aralık)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "Yılın en uzun gecesi geride kaldı",
+          "lines": [
+            { "text": "Hava soğuk, koltuk sıcak. Anlıyoruz." },
+            { "text": "Çay demlenirken esne." },
+            { "text": "Telefonda konuşurken yürü." },
+            { "text": "Reklam arasında 10 kez otur kalk." },
+            { "text": "Sevdiğin bir şarkıda dans et." },
+            { "text": "Küçük hareket de harekettir.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "Yılın en uzun gecesini geride bıraktık; günler artık yavaş yavaş uzuyor. ☀️\n\nHava soğukken dışarı çıkmak zor gelebilir ama hareket etmek için spor salonuna ya da ekipmana ihtiyacın yok. Çay demlenirken esne, telefonda konuşurken evin içinde yürü, reklam arasında sandalyeden 10 kez otur kalk, sevdiğin bir şarkıda dans et. Evde antrenmana başlamak bazen tam da bu kadar küçük bir adımdır.\n\nBattaniyenin altından çıkmayan arkadaşına gönder. 📩\n\nBir sağlık durumun varsa ya da uzun süredir hareketsizsen başlamadan önce doktoruna danış. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#spor", "#evdeantrenman", "#kişiselantrenör", "#kışgündönümü", "#21aralık", "#hareketet", "#mindora"],
+      "alt": "Koyu yeşil zemin üzerinde sırayla beliren yazılar: Yılın en uzun gecesi geride kaldı. Hava soğuk, koltuk sıcak. Anlıyoruz. Çay demlenirken esne. Telefonda konuşurken yürü. Reklam arasında 10 kez otur kalk. Sevdiğin bir şarkıda dans et. Küçük hareket de harekettir.",
+      "music": "Neşeli, tempolu, kış havasında bir trend ses ekle."
+    },
+    {
+      "id": "2-kaydirmali-nazik-yil-degerlendirmesi",
+      "format": "feed",
+      "theme": "lilac",
+      "publish": "Çarşamba 20:00 (23 Aralık)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Yıl biterken",
+          "title": "Bu yılı **kendine yüklenmeden** değerlendirmek için 5 soru",
+          "subtitle": "Başarı listesi yok, karne yok. Bir kâğıt, bir kalem yeter."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "1",
+          "heading": "Bu yıl bana ne iyi geldi?",
+          "text": "Büyük bir olay olması gerekmez. Bir insan, bir yer, bir alışkanlık ya da **tek bir öğleden sonra** olabilir."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "2",
+          "heading": "Zor olan neydi, onu nasıl taşıdım?",
+          "text": "Yalnızca zorluğu değil, **ona rağmen yaptıklarını** da yaz."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "3",
+          "heading": "Kimse görmedi ama ben biliyorum: ne başardım?",
+          "text": "Söylenen bir “hayır”, ertelenmeyen bir telefon, dinlenmek için verilen bir mola…"
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "4",
+          "heading": "Neyi bu yılda bırakmak istiyorum?",
+          "text": "Bir beklenti, bir kıyas ya da artık sana uymayan bir **“yapmalıyım”**."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "5",
+          "heading": "Yeni yılda neye biraz daha yer açmak isterim?",
+          "text": "Hedef değil, **yön** seç. Daha çok uyku, daha çok sohbet, daha az acele gibi."
+        },
+        {
+          "type": "cta",
+          "theme": "pine",
+          "heading": "Hepsini bugün yanıtlaman gerekmiyor.",
+          "text": "Kaydet; yılın son gecesinden önce sakin bir anda geri dön.",
+          "button": "Kaydet",
+          "url": "@mindora.live"
+        }
+      ],
+      "caption": "“Bu yıl ne yaptım ki?” diye sormadan önce, kendine daha nazik beş soru sor. 📝\n\nYıl sonu değerlendirmesi çoğu zaman yapılamayanların listesine dönüşüyor. Oysa neyin iyi geldiğine, zoru nasıl taşıdığına ve kimsenin görmediği küçük adımlara bakmak da yılın gerçek bir parçası. Soruların doğru cevabı yok; istediğini atlayabilir, istediğinde bırakabilirsin. Yanıtlar ağır geldiyse bunları bir psikologla konuşmak iyi gelebilir; online terapi de seçeneklerden biri.\n\nKaydet; yılbaşından önce sakin bir anda geri dön. 🔖\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez. Acil bir durumda 112'yi ara.",
+      "hashtags": ["#ruhsağlığı", "#psikolog", "#terapi", "#onlineterapi", "#yılsonu", "#özşefkat", "#mindora"],
+      "alt": "Yedi sayfalık kaydırmalı gönderi: Bu yılı kendine yüklenmeden değerlendirmek için 5 soru. Bu yıl bana ne iyi geldi? Zor olan neydi, onu nasıl taşıdım? Kimse görmedi ama ben biliyorum: ne başardım? Neyi bu yılda bırakmak istiyorum? Yeni yılda neye biraz daha yer açmak isterim? Son sayfa: Hepsini bugün yanıtlaman gerekmiyor, kaydet."
+    },
+    {
+      "id": "3-tekli-mit-aksam-yemek-saati",
+      "format": "feed",
+      "theme": "mint",
+      "publish": "Perşembe 13:00 (24 Aralık)",
+      "slides": [
+        {
+          "type": "mythfact",
+          "myth": "Akşam belli bir saatten sonra yemek yenmez.",
+          "fact": "Herkes için geçerli **tek bir saat yok.** Uyku düzenin, çalışma saatlerin ve gün içinde ne yediğin de önemli. Sana uyan düzen, komşununkinden farklı olabilir."
+        }
+      ],
+      "caption": "Saat 19.00'u geçti diye mutfağın kapısını kilitlemene gerek yok. 🕖\n\nAkşam yemeği için herkese uyan sihirli bir saat yok. Geç saatte çalışan biriyle sabah erken kalkan birinin düzeni aynı olmak zorunda değil. Kimileri yatmaya çok yakın yediğinde rahatsız hissedebilir; önemli olan kuralı ezberlemek değil, kendi gününe ve bedenine uyan düzeni bulmak. Bunu tek başına çözmek zorunda değilsin; online diyetisyen görüşmesi de bunun için var.\n\nBu cümleyi en son kimden duydun? Yorumlara yaz. 👇\n\nReflü ya da diyabet gibi bir sağlık durumun varsa öğün saatlerini doktorun ve diyetisyeninle planla. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#beslenme", "#diyetisyen", "#sağlıklıbeslenme", "#onlinediyetisyen", "#doğrubilinenyanlışlar", "#akşamyemeği", "#mindora"],
+      "alt": "Açık yeşil zemin üzerinde iki kutu. Mit: Akşam belli bir saatten sonra yemek yenmez. Gerçek: Herkes için geçerli tek bir saat yok. Uyku düzenin, çalışma saatlerin ve gün içinde ne yediğin de önemli. Sana uyan düzen, komşununkinden farklı olabilir."
+    },
+    {
+      "id": "4-reel-ne-zaman-evleniyorsun",
+      "format": "reel",
+      "theme": "lilac",
+      "seconds": 15,
+      "step": 2.2,
+      "publish": "Cuma 20:00 (25 Aralık)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "Yılbaşı sofrası, klasik soru",
+          "lines": [
+            { "text": "“Eee, ne zaman evleniyorsun?”" },
+            { "text": "“Haber olursa ilk sen duyarsın.”" },
+            { "text": "“Bu akşam bunu konuşmayalım.”" },
+            { "text": "“Asıl sen anlat, nasılsın?”" },
+            { "text": "Açıklama borcun yok.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "“Eee, ne zaman evleniyorsun?” Yılbaşı sofrasının değişmeyen misafiri. 🎄\n\nEvlilik, çocuk, iş, maaş… Soru çoğu zaman kötü niyetle sorulmaz ama yine de yorabilir. Cebinde birkaç nazik cümle olması işini kolaylaştırır: hafif bir espri, net bir “bu akşam bunu konuşmayalım” ya da konuyu karşındakine çevirmek. Sınır koymak sofrayı bozmak değil; orada daha rahat oturabilmenin bir yolu.\n\nBu soruyu bu yıl da duyacak olan arkadaşına gönder. 📩\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#yılbaşı", "#sınırkoymak", "#aileilişkileri", "#ruhsağlığı", "#psikolog", "#terapi", "#mindora"],
+      "alt": "Koyu mor zemin üzerinde sırayla beliren yazılar: Yılbaşı sofrası, klasik soru. Eee, ne zaman evleniyorsun? Haber olursa ilk sen duyarsın. Bu akşam bunu konuşmayalım. Asıl sen anlat, nasılsın? Açıklama borcun yok.",
+      "music": "Esprili, hafif gerilimli ya da komik bir trend ses ekle."
+    },
+    {
+      "id": "5-kaydirmali-salona-ilk-gidis",
+      "format": "feed",
+      "theme": "pine",
+      "publish": "Pazar 11:00 (27 Aralık)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Hareket",
+          "title": "Salona **ilk gidişinde** bilmen gereken 6 şey",
+          "subtitle": "Ocak'ta başlamayı düşünüyorsan önce bunu oku."
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "1",
+          "heading": "Herkes sana bakmıyor.",
+          "text": "Öyle hissetmen çok doğal. Ama çoğu kişi **kendi setini saymakla** meşgul."
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "2",
+          "heading": "Sakin saati sor.",
+          "text": "Üye olmadan önce salonun en boş saatlerini öğren. İlk günler daha rahat geçer."
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "3",
+          "heading": "İlk gün yalnızca tanış.",
+          "text": "Aletleri gez, soyunma odasını gör, biraz yürü. **Bu da sayılır.**"
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "4",
+          "heading": "Hafif başla.",
+          "text": "Önce hareketi öğren, ağırlık sonra gelir. Isınmayı ve soğumayı da plana kat."
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "5",
+          "heading": "Sormaktan çekinme.",
+          "text": "“Bu alet nasıl ayarlanıyor?” salonda en sık sorulabilecek sorulardan biri."
+        },
+        {
+          "type": "point",
+          "theme": "mint",
+          "number": "6",
+          "heading": "Ağrı varsa dur.",
+          "text": "Zorlanmak ile **ağrı** aynı şey değil. Keskin bir ağrı hissedersen bırak ve bir uzmana danış."
+        },
+        {
+          "type": "cta",
+          "theme": "lilac",
+          "heading": "İlk adımı tek başına atma.",
+          "text": "Mindora'da antrenör, diyetisyen ve psikologlar tek yerde. Belgeler incelenir, ön eşleşme ücretsiz.",
+          "button": "Ücretsiz eşleşme",
+          "url": "Bağlantı profilde"
+        }
+      ],
+      "caption": "Ocak'ta salona yazılmayı düşünüyorsun ama kapıdan girmek bile gözünde mi büyüyor? 🏋️\n\nYalnız değilsin; ilk gün çoğu kişiye yabancı gelir. Sakin saati sor, ilk gün yalnızca ortamla tanış, hafif başla, bilmediğini sormaktan çekinme ve ağrı hissedersen dur. Yanında bir kişisel antrenör olması, nereden başlayacağını bilmeni kolaylaştırabilir. Mindora'da kişisel antrenör, online diyetisyen ve online psikolog tek yerde; uzmanların belgeleri incelenir, ücreti baştan görürsün.\n\nÜcretsiz ön eşleşme için bağlantı profilde. 🔗\n\nBir sağlık durumun varsa ya da uzun süredir hareketsizsen başlamadan önce doktoruna danış. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#spor", "#kişiselantrenör", "#sporsalonu", "#sporabaşlamak", "#yeniyıl", "#antrenman", "#mindora"],
+      "alt": "Sekiz sayfalık kaydırmalı gönderi: Salona ilk gidişinde bilmen gereken 6 şey. Herkes sana bakmıyor. Sakin saati sor. İlk gün yalnızca tanış. Hafif başla. Sormaktan çekinme. Ağrı varsa dur. Son sayfa: İlk adımı tek başına atma; ön eşleşme ücretsiz."
+    },
+    {
+      "id": "6-hikayeler",
+      "format": "story",
+      "theme": "cream",
+      "publish": "Her gün bir tane (Pazartesi 21 – Cuma 25 Aralık)",
+      "slides": [
+        {
+          "type": "poll",
+          "theme": "lilac",
+          "heading": "Bu gece yılın en uzun gecesi. Kış akşamlarında sana ne iyi geliyor?",
+          "text": "Bazılarını isimsiz olarak hikâyede paylaşacağız.",
+          "sticker": "Soru kutusu çıkartması"
+        },
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Hava soğuyunca sen hangisisin?",
+          "text": "Evden çıkmadan deneyebileceğin fikirler bu akşamki Reels'te.",
+          "sticker": "Anket: “Yine de çıkarım 🧣” / “Battaniyeyle birim 🛋️”"
+        },
+        {
+          "type": "poll",
+          "heading": "Bu yıl kendine ne kadar nazik davrandın?",
+          "text": "Bu akşam yılı değerlendirmek için 5 nazik soru geliyor.",
+          "sticker": "Kaydırıcı çıkartması 💜"
+        },
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Akşam yemeği için herkese uyan tek bir saat var mı?",
+          "text": "Cevap bugün 13.00'teki gönderide.",
+          "sticker": "Test çıkartması: “Var” / “Yok” (doğru cevap: Yok)"
+        },
+        {
+          "type": "poll",
+          "theme": "pine",
+          "heading": "Yılbaşı sofrasında en çok hangi soru geliyor?",
+          "text": "Nazik cevaplar bu akşamki Reels'te.",
+          "sticker": "Anket: “Ne zaman evleniyorsun? 💍” / “İşler nasıl? 💼”"
+        }
+      ]
+    }
+  ]
+}
