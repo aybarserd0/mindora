@@ -31,10 +31,14 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 
 - (beslenme) Kışın sıcak içecekler: keyif mi, alışkanlık mı? (yasaksız, sade)
 - [2026-W52] Yılbaşı sofrasında “ne zaman evleniyorsun?” sorusuna hazırlık: nazik sınır cümleleri
-- Yeni yıl kararı yerine “niyet” belirlemek: daha nazik bir başlangıç
+- [2026-W53] Yeni yıl kararı yerine “niyet” belirlemek: daha nazik bir başlangıç — üç alanı birleştiren Reels
 - (hareket) Merdiven, yürüyüş, esneme: güne yayılan küçük hareketler
 - Tatil dönüşü ilk iş günü: yavaş başlamak da başlamaktır
-- (beslenme) Yeni yılda “detoks” baskısı: bedenine nazik bir dönüş (yasaksız)
+- [2026-W53] (beslenme) Yeni yılda “detoks” baskısı: bedenine nazik bir dönüş (yasaksız) — kaydırmalı olarak kullanıldı
+- [2026-W53] (hareket) 1 Ocak: büyük hedef yerine küçük bir adım (kısa yürüyüş, esneme)
+- (hareket) Ocak'ta salonlar dolarken: kalabalıkta bile kendi temponda kalmak
+- (beslenme) Soğuk havada çorba ve sıcak öğünler: pratik ve yasaksız fikirler
+- “Ocak hüznü” baskısı: yeni yıl herkese yeni bir sayfa gibi gelmeyebilir (normalleştirme, tanı koymadan)
 
 ## Kaydırmalı (kaydedilmelik)
 - [2026-W44] İlk terapi seansında ne olur?
@@ -44,7 +48,7 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - Terapiden en iyi verimi almanın 6 yolu
 - Seans arasında kendinle yapabileceğin küçük alıştırmalar
 - Yakınına terapiyi nasıl önerirsin?
-- Online terapiye hazırlık kontrol listesi (sessiz oda, kulaklık, internet)
+- [2026-W53] Online terapiye hazırlık kontrol listesi (sessiz oda, kulaklık, internet) — Pazar tanıtımıyla birleştirildi
 - Terapide “gerileme” hissi neden normal?
 - [2026-W45] Mindora nasıl çalışır? 4 adımda (psikolog, diyetisyen, antrenör)
 - Süpervizyon nedir, danışana ne kazandırır?
@@ -84,7 +88,7 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W49] (hareket) Mit: Ertesi gün kas ağrısı yoksa antrenman işe yaramamıştır
 - Mit: Terapiye başlayınca hemen iyi hissedersin
 
-- Alıntı: “Dinlenmek de üretkenliğin bir parçası.”
+- [2026-W53] Alıntı: “Dinlenmek de üretkenliğin bir parçası.” — 31 Aralık, yılın son günü ile
 - [2026-W50] Alıntı: “Ruh sağlığı bir lüks değil; herkesin hakkı.” — Dünya İnsan Hakları Günü (10 Aralık) ile
 - [2026-W52] (beslenme) Mit: Akşam belli bir saatten sonra yemek yenmez
 
@@ -129,3 +133,9 @@ Alanı belirtilmeyen konular psikolojidir; beslenme ve hareket konuları `(besle
 - [2026-W52] (beslenme) Test: Akşam yemeği için herkese uyan tek bir saat var mı?
 - [2026-W52] Anket: Yılbaşı sofrasında en çok hangi soru geliyor?
 - Kaydırıcı: Yeni yılın ilk haftasında enerjin nasıl?
+- [2026-W53] Kaydırıcı: Yılın son pazartesisi, enerjin ne durumda?
+- [2026-W53] Anket: Yeni yıl kararı alır mısın? “Listem hazır 📝” / “Akışına bırakırım 🌊”
+- [2026-W53] (beslenme) Test: Yılbaşından sonra bedenini “temizlemek” için özel bir kür şart mı?
+- [2026-W53] Soru kutusu: 2026'ya veda ederken, bu yıl sana en iyi gelen küçük şey neydi?
+- [2026-W53] (hareket) Anket: Yılın ilk günü, bugün biraz yürüyecek misin?
+- (beslenme) Anket: Kışın en sevdiğin sıcak öğün? “Çorba 🍲” / “Fırın yemeği 🥘”

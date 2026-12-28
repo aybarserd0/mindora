@@ -1,0 +1,240 @@
+{
+  "week": "2026-W53",
+  "theme": "Yeni yıla nazik bir başlangıç: karar yerine niyet, yılbaşı sonrası telafisiz beslenme, yılın son gününde dinlenmek, 1 Ocak'ta küçük bir adım ve online terapiye hazırlık (yılbaşı haftası)",
+  "posts": [
+    {
+      "id": "1-reel-karar-degil-niyet",
+      "format": "reel",
+      "theme": "lilac",
+      "seconds": 14,
+      "step": 2.4,
+      "publish": "Salı 20:00 (29 Aralık)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "2027 için karar değil, niyet",
+          "lines": [
+            { "text": "Her gün spor değil; daha çok hareket." },
+            { "text": "Yasak listesi değil; tabağa bir renk daha." },
+            { "text": "Hiç stres yok değil; zorlanınca yardım istemek." },
+            { "text": "Mükemmel bir yıl değil; daha nazik bir yıl.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "Ocak'ın ortasında unutulan uzun bir karar listesi yerine bu yıl başka bir şey dene: niyet. ✨\n\n“Her gün spor yapacağım”, “şekeri tamamen bırakacağım”, “hiç stres yapmayacağım”… Kulağa güçlü geliyor ama bir gün aksayınca bütün liste çöpe gidiyor. Niyet daha esnek: daha çok hareket etmek, tabağına bir renk daha eklemek, zorlandığında bir psikologla, bir diyetisyenle ya da bir kişisel antrenörle konuşmak. Mükemmel değil, sürdürülebilir.\n\nKarar listesi her yıl uzayan arkadaşına gönder. 📩\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#yeniyıl", "#yeniyılkararları", "#2027", "#ruhsağlığı", "#beslenme", "#spor", "#mindora"],
+      "alt": "Koyu mor zemin üzerinde sırayla beliren yazılar: 2027 için karar değil, niyet. Her gün spor değil; daha çok hareket. Yasak listesi değil; tabağa bir renk daha. Hiç stres yok değil; zorlanınca yardım istemek. Mükemmel bir yıl değil; daha nazik bir yıl.",
+      "music": "Sakin, umut veren, yeni yıl havasında bir trend ses ekle."
+    },
+    {
+      "id": "2-kaydirmali-yilbasi-sonrasi-telafi-yok",
+      "format": "feed",
+      "theme": "mint",
+      "publish": "Çarşamba 20:00 (30 Aralık)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Beslenme",
+          "title": "Yılbaşından sonra bedenini **“telafi” etmen** gerekmiyor",
+          "subtitle": "Detoks baskısı yerine güne nazikçe dönmek için 5 küçük adım."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "1",
+          "heading": "Bir sonraki öğünle devam et.",
+          "text": "Dünü telafi etmek için öğün atlaman gerekmiyor. **Alışık olduğun düzene** dönmek yeter."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "2",
+          "heading": "Çıkarmak yerine ekle.",
+          "text": "Yasak listesi yerine tabağına bir sebze, bir avuç bakliyat ya da bir meyve **ekle**."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "3",
+          "heading": "Suyu göz önünde tut.",
+          "text": "Masandaki bir şişe su ya da bir bardak bitki çayı, hatırlamayı kolaylaştırır."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "4",
+          "heading": "Uykunu da plana kat.",
+          "text": "Tatilde kayan uyku düzenine **yavaş yavaş** dön. Dinlenmiş bir gün, bedenini dinlemeyi kolaylaştırır."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "5",
+          "heading": "Suçluluk dilini bırak.",
+          "text": "“Çok kaçırdım, cezamı çekmeliyim” yerine: **“Güzel bir akşamdı, şimdi devam.”**"
+        },
+        {
+          "type": "cta",
+          "theme": "pine",
+          "heading": "Mucize kür yok; nazik bir düzen var.",
+          "text": "Kaydet; tatil sonrası ilk haftada yeniden bak.",
+          "button": "Kaydet",
+          "url": "@mindora.live"
+        }
+      ],
+      "caption": "Yılbaşı sofrasından hemen sonra gelen “detoks” baskısını sen de hissediyor musun? 🥗\n\nYeni yıla girerken bedenini özel bir kürle “temizlemen” ya da öğün atlayarak dünü telafi etmen gerekmiyor. Alışık olduğun düzene dönmek, tabağa bir şey eklemek, suyu göz önünde tutmak, uykunu toparlamak ve suçluluk dilini bırakmak çoğu zaman daha sürdürülebilir. Sana uygun düzeni bir online diyetisyenle birlikte kurabilirsin. Yemekle ilişkin zorlayıcı ya da suçluluk dolu hissettiriyorsa bunu bir psikologla konuşmak da iyi gelebilir.\n\nKaydet; tatil sonrası ilk haftada yeniden bak. 🔖\n\nBir sağlık durumun varsa beslenme düzenini doktorun ve diyetisyeninle planla. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez. Acil bir durumda 112'yi ara.",
+      "hashtags": ["#beslenme", "#diyetisyen", "#sağlıklıbeslenme", "#onlinediyetisyen", "#yeniyıl", "#detoks", "#mindora"],
+      "alt": "Yedi sayfalık kaydırmalı gönderi: Yılbaşından sonra bedenini telafi etmen gerekmiyor. Bir sonraki öğünle devam et. Çıkarmak yerine ekle. Suyu göz önünde tut. Uykunu da plana kat. Suçluluk dilini bırak. Son sayfa: Mucize kür yok; nazik bir düzen var. Kaydet."
+    },
+    {
+      "id": "3-tekli-alinti-dinlenmek",
+      "format": "feed",
+      "theme": "lilac",
+      "publish": "Perşembe 13:00 (31 Aralık)",
+      "slides": [
+        {
+          "type": "quote",
+          "text": "Dinlenmek de **üretkenliğin** bir parçası.",
+          "caption": "31 Aralık · Yılın son günü"
+        }
+      ],
+      "caption": "Yılın son gününde yapılacaklar listene tek bir madde ekle: dinlenmek. 🌙\n\nYıl sonu çoğu zaman bir yarış gibi geçiyor: işleri bitirmek, hedeflere yetişmek, son anda her şeyi toparlamak. Oysa durup nefes almak boşa geçen zaman değil; yeni yıla daha hafif girebilmenin yollarından biri. Bu akşam hiçbir şeyi yetiştirmek zorunda değilsin. Yorgunluğun uzun süredir geçmiyorsa bunu bir psikologla konuşmak da iyi gelebilir; online terapi bu adımı kolaylaştırabilir.\n\nBu cümleyi hikâyende paylaş; yılın son gününde birinin buna ihtiyacı olabilir. 🔁\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez. Acil bir durumda 112'yi ara.",
+      "hashtags": ["#ruhsağlığı", "#psikolog", "#terapi", "#dinlenmek", "#yılbaşı", "#31aralık", "#mindora"],
+      "alt": "Mor zemin üzerinde büyük harflerle alıntı: Dinlenmek de üretkenliğin bir parçası. Altında: 31 Aralık, yılın son günü."
+    },
+    {
+      "id": "4-reel-1-ocak-kucuk-adim",
+      "format": "reel",
+      "theme": "pine",
+      "seconds": 15,
+      "step": 2.2,
+      "publish": "Cuma 20:00 (1 Ocak)",
+      "slides": [
+        {
+          "type": "lines",
+          "kicker": "1 Ocak 2027",
+          "lines": [
+            { "text": "Herkes “bu yıl spora başlıyorum” diyor." },
+            { "text": "Üyelik, program, büyük hedefler…" },
+            { "text": "Peki bugün 15 dakika yürüsen?" },
+            { "text": "Ya da birkaç dakika esnesen?" },
+            { "text": "Yeni yıl küçük bir adımla da başlar.", "accent": true }
+          ]
+        }
+      ],
+      "caption": "Yılın ilk günü ve herkesin ağzında aynı cümle: “Bu yıl spora başlıyorum.” 👟\n\nBüyük hedefler heyecan verici ama ilk gün koca bir programla başlamak zorunda değilsin. Mahallede kısa bir yürüyüş, evde birkaç dakikalık esneme ya da sevdiğin bir şarkıda dans; başlangıç için yeter. Nereden başlayacağını bilmiyorsan bir kişisel antrenör sana uygun ve sürdürülebilir bir plan kurmanda yardımcı olabilir; evde antrenman da güzel bir seçenek.\n\nYeni yılda seninle birlikte yürüyecek arkadaşını yorumlarda etiketle. 👇\n\nBir sağlık durumun varsa ya da uzun süredir hareketsizsen başlamadan önce doktoruna danış. Bu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez.",
+      "hashtags": ["#spor", "#kişiselantrenör", "#evdeantrenman", "#yeniyıl", "#1ocak", "#yürüyüş", "#mindora"],
+      "alt": "Koyu yeşil zemin üzerinde sırayla beliren yazılar: 1 Ocak 2027. Herkes bu yıl spora başlıyorum diyor. Üyelik, program, büyük hedefler. Peki bugün 15 dakika yürüsen? Ya da birkaç dakika esnesen? Yeni yıl küçük bir adımla da başlar.",
+      "music": "Enerjik ama sakin, yürüyüş temposunda bir trend ses ekle."
+    },
+    {
+      "id": "5-kaydirmali-online-terapiye-hazirlik",
+      "format": "feed",
+      "theme": "pine",
+      "publish": "Pazar 11:00 (3 Ocak)",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Online terapi",
+          "title": "Online terapiye **hazırlık**: 6 maddelik kontrol listesi",
+          "subtitle": "Yeni yılda ilk seansını düşünüyorsan önce bunu kaydet."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "1",
+          "heading": "Sessiz ve kapalı bir alan bul.",
+          "text": "Kapısı kapanan bir oda ya da sakin bir köşe. Önemli olan **rahat konuşabilmen.**"
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "2",
+          "heading": "Kulaklık tak.",
+          "text": "Sesi daha net duyarsın; konuşman da **sende kalır.**"
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "3",
+          "heading": "Bağlantını önceden dene.",
+          "text": "İnterneti, kamerayı ve mikrofonu seanstan birkaç dakika önce kontrol et."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "4",
+          "heading": "Bildirimleri sustur.",
+          "text": "Seans boyunca **yalnızca kendine** odaklan. Mesajlar bekleyebilir."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "5",
+          "heading": "Yanına su ve bir defter al.",
+          "text": "Aklına gelenleri not etmek, seanstan sonra düşünmeyi kolaylaştırır."
+        },
+        {
+          "type": "point",
+          "theme": "cream",
+          "number": "6",
+          "heading": "Sonrasına küçük bir boşluk bırak.",
+          "text": "Hemen toplantıya girmek yerine birkaç dakika nefes al, kısa bir yürüyüş yap."
+        },
+        {
+          "type": "cta",
+          "theme": "lilac",
+          "heading": "Yeni yılda ilk adımı atmak istersen.",
+          "text": "Mindora'da psikolog, diyetisyen ve antrenörler tek yerde. Belgeler incelenir, ücret baştan görünür, ön eşleşme ücretsiz.",
+          "button": "Ücretsiz eşleşme",
+          "url": "Bağlantı profilde"
+        }
+      ],
+      "caption": "Online terapiyi düşünüyorsun ama “evden nasıl olacak?” sorusu aklını mı kurcalıyor? 💻\n\nBirkaç küçük hazırlık, ilk seansı çok daha rahat hale getirir: sessiz bir alan, kulaklık, önceden denenmiş bir bağlantı, susturulmuş bildirimler, yanında su ve bir defter, seanstan sonra da kendine birkaç dakika. Mindora'da online psikolog, online diyetisyen ve kişisel antrenörler tek yerde; uzmanların belgeleri incelenir, ücreti baştan görürsün.\n\nÜcretsiz ön eşleşme için bağlantı profilde. 🔗\n\nBu içerik bilgilendirme amaçlıdır; tanı ve tedavinin yerine geçmez. Acil bir durumda 112'yi ara.",
+      "hashtags": ["#onlineterapi", "#onlinepsikolog", "#terapi", "#psikolog", "#ruhsağlığı", "#yeniyıl", "#mindora"],
+      "alt": "Sekiz sayfalık kaydırmalı gönderi: Online terapiye hazırlık, 6 maddelik kontrol listesi. Sessiz ve kapalı bir alan bul. Kulaklık tak. Bağlantını önceden dene. Bildirimleri sustur. Yanına su ve bir defter al. Sonrasına küçük bir boşluk bırak. Son sayfa: Yeni yılda ilk adımı atmak istersen; ön eşleşme ücretsiz."
+    },
+    {
+      "id": "6-hikayeler",
+      "format": "story",
+      "theme": "cream",
+      "publish": "Her gün bir tane (Pazartesi 28 Aralık – Cuma 1 Ocak)",
+      "slides": [
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Yılın son pazartesisi. Enerjin ne durumda?",
+          "text": "Bu hafta yeni yıla nazik bir başlangıç için küçük fikirler paylaşacağız.",
+          "sticker": "Kaydırıcı çıkartması 🔋"
+        },
+        {
+          "type": "poll",
+          "theme": "lilac",
+          "heading": "Yeni yıl kararı alır mısın?",
+          "text": "Karar yerine niyet fikri bu akşamki Reels'te.",
+          "sticker": "Anket: “Listem hazır 📝” / “Akışına bırakırım 🌊”"
+        },
+        {
+          "type": "poll",
+          "theme": "mint",
+          "heading": "Yılbaşından sonra bedenini “temizlemek” için özel bir kür şart mı?",
+          "text": "Cevap bu akşamki gönderide.",
+          "sticker": "Test çıkartması: “Şart” / “Değil” (doğru cevap: Değil)"
+        },
+        {
+          "type": "poll",
+          "heading": "2026'ya veda ederken: bu yıl sana en iyi gelen küçük şey neydi?",
+          "text": "Bazılarını isimsiz olarak hikâyede paylaşacağız.",
+          "sticker": "Soru kutusu çıkartması"
+        },
+        {
+          "type": "poll",
+          "theme": "pine",
+          "heading": "Yılın ilk günü. Bugün biraz yürüyecek misin?",
+          "text": "Küçük bir başlangıç fikri bu akşamki Reels'te.",
+          "sticker": "Anket: “Çıkıyorum 🚶” / “Yarın bakarız 😴”"
+        }
+      ]
+    }
+  ]
+}
